@@ -6,27 +6,25 @@ The following modules were not unloaded:
   (Use "module --force purge" to unload all):
 
   1) noarch   2) releases/2025b
-12:26:08 | INFO | ======================================================================
-12:26:08 | INFO | Processing Bruxelles
-12:26:08 | INFO | ======================================================================
-12:26:08 | INFO | Reading ERA5 cache /home/elic/fmasson/git/fmassonn.github.io/climate-indices/data/ERA5_T2M_Bruxelles.parquet
-12:26:08 | INFO | Downloading ERA5 for Bruxelles: 2026-08-10 -> 2026-12-10
-2026-12-15 12:26:08,606 INFO [2026-10-06T00:00:00Z] **Data Stores Service protection measures** affecting data downloads and account access: [please read our Announcement](https://forum.ecmwf.int/t/data-stores-service-protection-measures-affecting-data-downloads-and-account-access-cds-ads-ewds-ecds/15481) before enquiring with ECMWF Support.
+12:26:07 | INFO | ======================================================================
+12:26:07 | INFO | Processing Bruxelles
+12:26:07 | INFO | ======================================================================
+12:26:07 | INFO | Reading ERA5 cache /home/elic/fmasson/git/fmassonn.github.io/climate-indices/data/ERA5_T2M_Bruxelles.parquet
+12:26:08 | INFO | Downloading ERA5 for Bruxelles: 2026-08-11 -> 2026-12-11
+2026-12-16 12:26:08,531 INFO [2026-10-06T00:00:00Z] **Data Stores Service protection measures** affecting data downloads and account access: [please read our Announcement](https://forum.ecmwf.int/t/data-stores-service-protection-measures-affecting-data-downloads-and-account-access-cds-ads-ewds-ecds/15481) before enquiring with ECMWF Support.
 12:26:08 | INFO | [2026-10-06T00:00:00Z] **Data Stores Service protection measures** affecting data downloads and account access: [please read our Announcement](https://forum.ecmwf.int/t/data-stores-service-protection-measures-affecting-data-downloads-and-account-access-cds-ads-ewds-ecds/15481) before enquiring with ECMWF Support.
-2026-12-15 12:26:08,824 INFO Request ID is c0bcb19a-404e-4d21-a411-d22316304f18
-12:26:08 | INFO | Request ID is c0bcb19a-404e-4d21-a411-d22316304f18
-2026-12-15 12:26:08,883 INFO status has been updated to accepted
+2026-12-16 12:26:08,693 INFO Request ID is 400ed380-dace-4930-976c-a8fcb8d3e4c4
+12:26:08 | INFO | Request ID is 400ed380-dace-4930-976c-a8fcb8d3e4c4
+2026-12-16 12:26:08,755 INFO status has been updated to accepted
 12:26:08 | INFO | status has been updated to accepted
-2026-12-15 12:26:22,712 INFO status has been updated to running
-12:26:22 | INFO | status has been updated to running
-2026-12-15 12:26:30,366 INFO status has been updated to successful
+2026-12-16 12:26:30,895 INFO status has been updated to successful
 12:26:30 | INFO | status has been updated to successful
-12:26:30 | INFO | Downloading https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-15/4034fe095575f15b0e65abf59ebd939f.zip
+12:26:30 | INFO | Downloading https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-16/27b7d967b2fe6ba657085a0b5408518c.zip
 Python executable: /opt/easybuild/soft/2025b/software/Python/3.13.5-GCCcore-14.3.0/bin/python3
 Python version: 3.13.5 (main, Jan  9 2026, 16:06:45) [GCC 14.3.0]
 Python path: ['/home/elic/fmasson/git/fmassonn.github.io/climate-indices', '/opt/easybuild/soft/2025b/software/matplotlib/3.10.5-gfbf-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/fonttools/4.58.5-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Tkinter/3.13.5-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/LLVM/20.1.8-GCCcore-14.3.0/lib/python', '/opt/easybuild/soft/2025b/software/ELIC_Python/1-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/basemap/2.0.0-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/statsmodels/0.14.6-gfbf-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/h5netcdf/1.7.3-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/h5py/3.14.0-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/geopandas/1.1.2-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/numba/0.62.0-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/scikit-learn/1.7.1-gfbf-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/networkx/3.5-gfbf-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/ESMPy/8.9.0-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/hatchling/1.27.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/plotly.py/6.5.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/zarr/3.1.5-gfbf-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Deprecated/1.3.1-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/wrapt/1.17.3-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/py-cpuinfo/9.0.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/dask/2025.9.1-gfbf-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/bokeh/3.7.3-gfbf-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Cartopy/0.25.0-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/pyproj/3.7.1-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Fiona/1.10.1-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Shapely/2.1.1-gfbf-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/netcdf4-python/1.7.2-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/mpi4py/4.1.0-gompi-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/jupyter-resource-usage/1.2.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/jupyterlmod/5.3.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/jupyter-server-proxy/4.4.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/aiohttp/3.12.15-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/nbclassic/1.3.3-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/JupyterNotebook/7.4.7-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/JupyterLab/4.4.9-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/jupyter-server/2.17.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/BeautifulSoup/4.14.2-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/PyZMQ/27.1.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/JupyterHub/5.4.2-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/PyYAML/6.0.2-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/pydantic/2.11.9-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/SQLAlchemy/2.0.41-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Mako/1.3.10-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/psycopg/3.2.9-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Greenlet/3.2.3-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/PycURL/7.45.7-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/tornado/6.5.1-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/bcrypt/4.3.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/IPython/9.4.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/jedi/0.19.2-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/lxml/6.0.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Z3/4.15.1-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/GDAL/3.11.3-foss-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Pillow/11.3.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/X11/20250608-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/SciPy-bundle/2025.07-gfbf-2025b/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Python-bundle-PyPI/2025.07-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/virtualenv/20.32.0-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/cryptography/45.0.5-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/cffi/1.17.1-GCCcore-14.3.0/lib/python3.13/site-packages', '/opt/easybuild/soft/2025b/software/Python/3.13.5-GCCcore-14.3.0/lib/python313.zip', '/opt/easybuild/soft/2025b/software/Python/3.13.5-GCCcore-14.3.0/lib/python3.13', '/opt/easybuild/soft/2025b/software/Python/3.13.5-GCCcore-14.3.0/lib/python3.13/lib-dynload', '/opt/easybuild/soft/2025b/software/Python/3.13.5-GCCcore-14.3.0/lib/python3.13/site-packages']
-4034fe095575f15b0e65abf59ebd939f.zip:   0%|          | 0.00/21.2k [00:00<?, ?B/s]4034fe095575f15b0e65abf59ebd939f.zip: 100%|██████████| 21.2k/21.2k [00:00<00:00, 134kB/s]                                                                                         12:26:31 | INFO | Reading ERA5 CSV: reanalysis-era5-single-levels-timeseries-sfcsua_vccp.csv
-12:26:31 | INFO | ERA5 cache contains 762120 hourly values (1940-01-01 00:00:00+00:00 -> 2026-12-09 23:00:00+00:00)
+27b7d967b2fe6ba657085a0b5408518c.zip:   0%|          | 0.00/21.2k [00:00<?, ?B/s]27b7d967b2fe6ba657085a0b5408518c.zip: 100%|██████████| 21.2k/21.2k [00:00<00:00, 137kB/s]                                                                                         12:26:31 | INFO | Reading ERA5 CSV: reanalysis-era5-single-levels-timeseries-sfchjfih5z6.csv
+12:26:31 | INFO | ERA5 cache contains 762144 hourly values (1940-01-01 00:00:00+00:00 -> 2026-12-10 23:00:00+00:00)
 12:26:31 | INFO | Computing daily statistics.
 12:26:31 | INFO | Downloading recent KMI/IRM observations for Uccle.
 12:26:32 | INFO | Adding 5 recent KMI observation days.
@@ -36,14 +34,14 @@ Python path: ['/home/elic/fmasson/git/fmassonn.github.io/climate-indices', '/opt
 12:26:37 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/output/daily_statistics_T2M_Bruxelles.csv
 12:26:37 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/climatology_Bruxelles.png
 12:26:37 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_last365d.png
-12:26:38 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_MinMax_Bruxelles_last365d.png
-12:26:38 | INFO | Producing annual figure 1940
+12:26:37 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_MinMax_Bruxelles_last365d.png
+12:26:37 | INFO | Producing annual figure 1940
 12:26:38 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1940.png
 12:26:38 | INFO | Producing annual figure 1941
 12:26:38 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1941.png
 12:26:38 | INFO | Producing annual figure 1942
-12:26:39 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1942.png
-12:26:39 | INFO | Producing annual figure 1943
+12:26:38 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1942.png
+12:26:38 | INFO | Producing annual figure 1943
 12:26:39 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1943.png
 12:26:39 | INFO | Producing annual figure 1944
 12:26:39 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1944.png
@@ -70,14 +68,14 @@ Python path: ['/home/elic/fmasson/git/fmassonn.github.io/climate-indices', '/opt
 12:26:43 | INFO | Producing annual figure 1955
 12:26:43 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1955.png
 12:26:43 | INFO | Producing annual figure 1956
-12:26:44 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1956.png
-12:26:44 | INFO | Producing annual figure 1957
+12:26:43 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1956.png
+12:26:43 | INFO | Producing annual figure 1957
 12:26:44 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1957.png
 12:26:44 | INFO | Producing annual figure 1958
 12:26:44 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1958.png
 12:26:44 | INFO | Producing annual figure 1959
-12:26:45 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1959.png
-12:26:45 | INFO | Producing annual figure 1960
+12:26:44 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1959.png
+12:26:44 | INFO | Producing annual figure 1960
 12:26:45 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1960.png
 12:26:45 | INFO | Producing annual figure 1961
 12:26:45 | INFO | Written /home/elic/fmasson/git/fmassonn.github.io/climate-indices/figures/T2M_Bruxelles_1961.png
